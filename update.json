@@ -1,0 +1,8 @@
+{
+  "versionCode": 78,
+  "versionName": "1.9.45",
+  "notes": "首个正式发布版本：release 签名 + R8 混淆，安装包 2.2 MB。",
+  "url": "https://github.com/chenpanlkn/gongzhi-e-station/releases/latest/download/app-release.apk",
+  "sha256": "53c024168c57a2a5a5e5b0d993f6d5a333ef45be3d62d8e9a212f14d476e5c16",
+  "force": false
+}
