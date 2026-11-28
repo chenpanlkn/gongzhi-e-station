@@ -1,8 +1,8 @@
 {
-  "versionCode": 78,
-  "versionName": "1.9.45",
-  "notes": "首个正式发布版本：release 签名 + R8 混淆，安装包 2.2 MB。",
-  "url": "https://github.com/chenpanlkn/gongzhi-e-station/releases/latest/download/app-release.apk",
-  "sha256": "53c024168c57a2a5a5e5b0d993f6d5a333ef45be3d62d8e9a212f14d476e5c16",
+  "versionCode": 79,
+  "versionName": "1.9.46",
+  "notes": "新增「检查更新」：设置页可手动检查，启动时 24 小时自动查一次，有新版弹窗提示并可直接下载。",
+  "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.46.apk",
+  "sha256": "a5b8bd0c74d31299dc0a3ab3ff5866b1fb415a1088c40588541581bb83f2c69a",
   "force": false
 }
