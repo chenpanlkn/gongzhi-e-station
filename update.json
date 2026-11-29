@@ -1,6 +1,6 @@
 {
   "versionCode": 80,
-  "versionName": "1.9.47",
+  "versionName": "1.947",
   "notes": "更新检查换用多个国内镜像，不挂 VPN 也能查；新增应用内下载和 sha256 校验，下完直接拉起安装器。",
   "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.47.apk",
   "sha256": "118946cb536e403eaadd54a910d591eea573271f8876e0148e8f79905905dbcd",
