@@ -1,8 +1,8 @@
 {
-  "versionCode": 80,
-  "versionName": "1.9.47",
-  "notes": "更新检查换用多个国内镜像，不挂 VPN 也能查；新增应用内下载和 sha256 校验，下完直接拉起安装器。",
-  "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.47.apk",
-  "sha256": "118946cb536e403eaadd54a910d591eea573271f8876e0148e8f79905905dbcd",
+  "versionCode": 92,
+  "versionName": "1.9.59",
+  "notes": "教务课表同步重做：不再只取当前周，而是按周把整学期（1-20 周）都拉下来，第 14/15 周缺课、周次错乱的问题已修好，同步后开学日也会自动对齐。另外补上了「上课提醒」和「作业按需刷新」：打开 App 先显示上次的结果，只有刚下课或超过 3 小时才自动重抓，界面会显示上次更新时间。",
+  "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.59.apk",
+  "sha256": "e9e000beb27e3a648a4dc50ae99e5fca740b1d0ea6d2ee961ad3269b45e68f1a",
   "force": false
 }
