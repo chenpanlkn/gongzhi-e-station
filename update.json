@@ -1,9 +1,10 @@
 {
-  "versionCode": 109,
-  "versionName": "1.9.76",
-  "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.76.apk",
-  "sha256": "c299d5f41544d7e28c93e94b86093da057b8a87d78c67483d44ee678ff43a027",
-  "changelog": "1. 更新包改成作者私钥签名校验：即使仓库或镜像被人换了包，App 也会拒绝，不再只比 sha256。2. 修好更新说明：之前只读 notes 字段，线上清单用的是 changelog，所以弹窗里的说明一直是空的。3. 提前告知：之后的版本会换签名密钥，那一版需要先卸载再装；现在弹一次说明，设置里也能再看。",
+  "versionCode": 128,
+  "versionName": "1.9.95",
+  "url": "https://cdn.jsdelivr.net/gh/chenpanlkn/gongzhi-e-station@main/app-1.9.95.apk",
+  "sha256": "5e5c012ce93513837d6319d39a794ebf4de74bbb7c9a88f059c2af3f72312835",
   "force": false,
-  "sig": "MEYCIQCP2rzA1SjJPoBqP4fRbwwx5SjoY5yMtMZjrB+YP76FXgIhAPQ1QC1EmzdGqhd/GWhQs7M35K5eEYnG6NB2UIG3UVI3"
+  "changelog": "1. 这版换了签名：如果安装时提示「应用未安装」，请先卸载旧版，再用浏览器打开下载链接装一次。卸载会清掉登录态（课表可重新从教务同步，学习通、慧生活798、趣智校园需要重新登录）。2. 新增：快递驿站与拼多多身份码、桌面快捷方式、防重打包、液态玻璃底栏、新 App 图标。3. 删掉过期的「下次更新要卸载重装」弹窗和设置里的重装说明。",
+  "notes": "1. 这版换了签名：如果安装时提示「应用未安装」，请先卸载旧版，再用浏览器打开下载链接装一次。卸载会清掉登录态（课表可重新从教务同步，学习通、慧生活798、趣智校园需要重新登录）。2. 新增：快递驿站与拼多多身份码、桌面快捷方式、防重打包、液态玻璃底栏、新 App 图标。3. 删掉过期的「下次更新要卸载重装」弹窗和设置里的重装说明。",
+  "sig": "MEYCIQDDBTY9A3wIGhlcd9vp8Zl2kn1ttrF/lHMF81ZV9Ws6MwIhAMXsani68x1mzwH/eZpFTL3+nrlJ5u+oCHHK9Ewv7976"
 }
